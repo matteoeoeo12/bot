@@ -2,11 +2,10 @@ import discord
 
 from discord.ext import commands
 
-# la variabile intents contiene i permessi al bot
-intents = discord.Intents.default()
-# abilita il permesso a leggere i contenuti dei messaggi
+
 intents.message_content = True
-# crea un bot e passa gli indents
+
+
 bot = discord.bot(intents=intents)
 
 @bot.event
